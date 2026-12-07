@@ -47,6 +47,3 @@ Alternatively deploy the folder to Netlify or Cloudflare Pages as a static site 
 - Cost history on each inventory item shows the transaction date and how each repair is treated. A repair entered later with a date on or before the sale will be allocated to cost of goods sold and update that sale month's profit.
 - This is a simplified management P&L, not a formal accrual accounting or tax statement.
 
-## Recommended next version
-Use Supabase (auth + Postgres + row-level security) or another secure backend, plus a scheduled email service (Resend or similar) for monthly email reports. Keep secrets only on the server.
-
