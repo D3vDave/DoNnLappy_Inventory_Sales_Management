@@ -2,6 +2,8 @@
 
 A mobile-first, dark-navy business tracker for laptop resale and services. Currency is Philippine peso (PHP).
 
+**Live version:** [Open DoNn Lappy Manager](https://endearing-kataifi-259391.netlify.app/)
+
 ## Features
 - Add/edit inventory with a classification (laptop, desktop PC, monitor, accessory, component, or other), purchase cost, asking price, purchase date, specifications, source and notes.
 - Search and filter inventory, sales, service jobs and expenses; lists are grouped by classification or category.
